@@ -9,24 +9,42 @@
 <a class="nav-cta" href="/#download">Get BinBunny</a>
 </nav></header>
 <main class="wrap"><article>
-<h1>Privacy Policy</h1><p class="note">Effective September 9, 2026. BinBunny is made by SomexAI Applications Group, LLC ("we").</p>
-<h2>What BinBunny collects</h2>
+<h1>Privacy Policy</h1><p class="note">Effective December 30, 2026. BinBunny is a home inventory app for iPhone made by SomexAI Applications Group, LLC ("we").</p>
+<h2>Summary</h2>
 <ul>
-<li><strong>Photos and item details you add.</strong> Stored on your device. If you sign in and have Pro, Lifetime, or a household membership, they are also stored in your account so they sync between your devices. If you join a household, the other members can see and edit the items, locations, and photos you share with it, and you can see theirs. Otherwise nothing leaves your phone unless you add your own OpenAI key.</li>
-<li><strong>Account information.</strong> Your email address (or Apple ID relay address) when you create an account, and your scan-credit balance.</li>
-<li><strong>Purchases.</strong> Processed by Apple. We receive a transaction identifier to credit your account; we never see payment details.</li>
-<li><strong>Diagnostics.</strong> Basic server logs (request time, status, token counts and cost of AI calls) to run the service and prevent abuse.</li>
+<li><strong>No account needed.</strong> Without signing in, everything you record stays on your iPhone.</li>
+<li><strong>Optional cloud sync.</strong> If you sign in to back up, sync or share with your household, your inventory and photos are stored on Google Firebase servers we operate.</li>
+<li><strong>AI naming sends a photo for analysis.</strong> When you ask the AI to name an item, that photo goes to OpenAI to be identified.</li>
+<li><strong>No analytics, no ads, no tracking.</strong> The app contains no third-party analytics or advertising code, and we never sell your data.</li>
 </ul>
-<h2>How AI identification works</h2>
-<p>When you scan an item, the photo (downscaled) and any hint you type are sent to OpenAI to identify the item. If you use BinBunny Cloud, the request goes through our server, which holds our OpenAI key. If you add your own OpenAI key, the photo goes directly from your phone to OpenAI and never touches our servers. OpenAI's API terms state that API data is not used to train their models. Photos are not stored by OpenAI beyond processing and abuse monitoring under their policy.</p>
-<h2>Where data is stored</h2>
-<p>Account data, items, and photos are stored with Supabase in the United States, isolated per user. Photos are in a private bucket readable only by you. Your own OpenAI key is stored in the iOS Keychain on your device only.</p>
-<h2>What we don't do</h2>
-<ul><li>We don't sell or share your data with advertisers.</li><li>We don't use your photos or inventory to train models.</li><li>We don't track you across other apps or websites.</li></ul>
+<h2>What the app stores on your iPhone</h2>
+<p>Your items, locations, notes, estimated values and photos are stored in the app on your iPhone. Without an account, nothing leaves your phone except as described under AI naming and Exports below.</p>
+<h2>Accounts</h2>
+<p>Signing in is optional. It's needed for cloud backup and sync, household sharing and BinBunny Pro's AI naming. You can sign in with Apple or with a link sent to your email address. Sign-in is handled by Google Firebase Authentication, which stores your email address (or the private relay address Apple gives us, if you choose to hide yours) and a user ID.</p>
+<h2>Cloud backup, sync and household sharing</h2>
+<p>When you're signed in with BinBunny Pro, BinBunny Lifetime or as a member of a household, the app copies your inventory to our Firebase project so it syncs between your devices: item names, categories, quantities, notes, AI descriptions, estimated values, brand, model and serial number, purchase date and price, warranty date, locations, box labels, and item photos. It is stored on Google Cloud servers in the United States. Access rules allow only your account, and members of a household you join, to read it.</p>
+<p>If you create or join a household, the people in it can see and edit the inventory you share with it, and see each member's email address. Leaving a household moves the items you added back to your own account.</p>
+<h2>AI naming</h2>
+<p>When you ask BinBunny to name an item, it sends that photo (or, for a video walkthrough, still frames taken from the video) to OpenAI for identification, along with any hint you type. The video itself and its audio are not uploaded.</p>
+<ul>
+<li><strong>With BinBunny Pro,</strong> the photo goes to our server, which sends it to OpenAI and returns the result. We don't store the photo for this. We keep a record of each request (your user ID, the time, the AI model, the scan quality, and its usage and cost) to run the service and prevent abuse.</li>
+<li><strong>With your own OpenAI key,</strong> the photo goes straight from your iPhone to OpenAI under your own OpenAI account. We receive nothing. Your key is kept in the iOS Keychain on your iPhone.</li>
+</ul>
+<p>OpenAI processes these photos under its API terms. See OpenAI's <a href="https://openai.com/policies/privacy-policy/">privacy policy</a>. If you name items yourself, no photo is sent anywhere.</p>
+<h2>Purchases</h2>
+<p>Purchases and subscriptions are handled by Apple through the App Store, and we receive no payment details. If you're signed in, the app sends us Apple's signed record of your purchase (the product, a transaction ID and the expiry date) so your account knows you have Pro or Lifetime. Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a> applies to the transaction.</p>
+<h2>Camera, photos, microphone and NFC</h2>
+<p>BinBunny uses the camera to photograph items, your photo library only for photos and videos you pick, and the microphone only because iOS records sound with video; the audio is not used. NFC is used to read and program stickers on your boxes. None of this runs in the background.</p>
+<h2>Box labels</h2>
+<p>Each box label is a link to the box's ID on somexai-binbunny.web.app. Scanning it opens the box in the app. If someone scans it without the app, a page explains the label. The link contains no inventory details.</p>
+<h2>Exports and sharing</h2>
+<p>When you export a PDF report or CSV, the file is created on your iPhone and goes only where you choose to send it (AirDrop, Mail, Files, print). We never see it.</p>
+<h2>Children</h2>
+<p>BinBunny is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
 <h2>Deleting your data</h2>
-<p>Delete individual items or locations in the app at any time. To delete your account and everything in it, go to Settings → Account → Delete Account, or email <a href="mailto:support@somexai.com">support@somexai.com</a> from your account address. Deletion removes your profile, items, photos, scan history, and credit records within 30 days. Unused scan credits are forfeited.</p>
-<h2>Children</h2><p>BinBunny is not directed to children under 13 and we don't knowingly collect their data.</p>
-<h2>Changes</h2><p>We'll post updates here and change the effective date. Material changes will be announced in the app.</p>
+<p>In the app, Settings → Account → Delete Account removes your account and everything stored with it in the cloud: your inventory, photos, AI request records, purchase records and your sign-in. If a purchase was refunded, we keep a record of that transaction (its Apple transaction ID, the product and the refund date) without anything that identifies you, so it can't be redeemed again. If you can't use the app, email <a href="mailto:support@somexai.com">support@somexai.com</a> from your account's address and we'll delete the account within 30 days. Items stored only on your iPhone are removed when you delete the app. Apple keeps its own record of App Store purchases.</p>
+<h2>Changes to this policy</h2>
+<p>If the app changes what it does with your information, we will update this page and the effective date, and describe the change in the app's release notes.</p>
 <h2>Contact</h2><p>SomexAI Applications Group, LLC · <a href="mailto:support@somexai.com">support@somexai.com</a></p>
 </article></main><footer class="wrap"><span>© 2026 SomexAI Applications Group, LLC · BinBunny is a SomexAI product</span><span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/support">Support</a> · <a href="mailto:support@somexai.com">support@somexai.com</a></span></footer><script src="/nav.js" defer></script>
 </body></html>
